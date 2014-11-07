@@ -5,12 +5,12 @@ The goal of this project is to gather all the Dutch developers, consultants and 
 h4. Organizational notes
 
 This is a new project, so everything has to be designed, started and configured. We are thinking about this and working to find the best way to create a real meeting point for the Dutch Odoo community. Meanwhile, let's start with some simple solutions to manage everyday needs:
-* This wiki will be the public interface on what has been decided about the project
+* This wiki will be the public interface on what has been decided about the project.
 * The operative tasks will be inserted in the Odoo system of OCA by the Project Leader; in this way also the "project page":http://odoo-community.org/project/62 will be updated with the status of the community's work.
-* The place for discussions and proposals is the "issues section": https://github.com/OCA/l10n-netherlands/issues of the project; be sure to use the right labels to not generate confusion.
+* The place for discussions and proposals is the "issues section":https://github.com/OCA/l10n-netherlands/issues of the project; be sure to use the right labels to not generate confusion.
 
 h4. Rules of the house
 * This is a community, and as a community everybody is welcome to join and help in the way he can: any kind of contribution is appreciated and for that we will be grateful.
 * Every aspect of the project can be discussed in a polite and respectful way in order to reach the best possible solution for the success of the project. 
 * Although this is a community strongly bound with The Netherlands, to reach as many users as possible, the use of English will be highly appreciated.
-* For all the technical conventions please refer to the officials "OCA contribution guidelines":http://odoo-community.org/page/website.how-to
+* For all the technical conventions please refer to the officials "OCA contribution guidelines":http://odoo-community.org/page/website.how-to .
