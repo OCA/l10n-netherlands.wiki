@@ -9,7 +9,7 @@ Available for:
 * Odoo V8
 
 _Related discussions:_
-* "Module proposal":https://github.com/OCA/l10n-netherlands/issues/2
+* "Module proposal for Odoo V7":https://github.com/OCA/l10n-netherlands/issues/2
 
 h4. l10n_nl_xaf_auditfile_export
 
@@ -20,7 +20,7 @@ Available for:
 * Odoo V8
 
 _Related discussions:_
-* "Module proposal":https://github.com/OCA/l10n-netherlands/issues/1
+* "Module proposal for Odoo V7":https://github.com/OCA/l10n-netherlands/issues/1
 
 
 
