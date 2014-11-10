@@ -4,12 +4,20 @@ h4. l10n_nl
 
 A module containing basic configurations to fit the general customs and traditions of the Netherlands
 
+Available for:
+* Odoo V7
+* Odoo V8
+
 _Related discussions:_
 * "Module proposal":_https://github.com/OCA/l10n-netherlands/issues/2
 
 h4. l10n_nl_xaf_auditfile_export
 
 Module to export the financial (accounting) information from Odoo to an .XAF file according to the "model provided by the Dutch tax authorities":http://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/aangifte_betalen_en_toezicht/toezicht/handhaving_en_controle/belastingcontrole_met_de_auditfile.
+
+Available for:
+* Odoo V7
+* Odoo V8
 
 _Related discussions:_
 * "Module proposal":https://github.com/OCA/l10n-netherlands/issues/1
