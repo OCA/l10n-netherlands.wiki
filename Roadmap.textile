@@ -1,6 +1,6 @@
 This page is in progress...
 Meanwhile for the OCA members there is a document attached to the project 'Local Netherlands Maintainers' containing a draft of the roadmap.
 
-||*Module*|*Short description*|*V7*|*V8*|
+||*Module*|*Short description*|*OdooV7*|*OdooV8*|
 |#1|"l10n_nl_xafauditfile_export":https://github.com/OCA/l10n-netherlands/issues/1|Exporting of financial information in .xaf|11/14|11/14|
 ||...|...|...|...|
