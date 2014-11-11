@@ -1,6 +1,6 @@
 h2. Dutch localization modules
 
-h4. l10n_nl
+h4. l10n_nl_configurations
 
 A module containing basic configurations to fit the general customs and traditions of the Netherlands
 
