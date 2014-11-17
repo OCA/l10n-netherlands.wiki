@@ -13,4 +13,6 @@ h4. Rules of the house
 * This is a community, and as a community everybody is welcome to join and help in the way he can: any kind of contribution is appreciated and for that we will be grateful.
 * Every aspect of the project can be discussed in a polite and respectful way in order to reach the best possible solution for the success of the project. 
 * Although this is a community strongly bound with The Netherlands, to reach as many users as possible, the use of English will be highly appreciated.
-* For all the technical conventions please refer to the officials "OCA contribution guidelines":http://odoo-community.org/page/website.how-to .
+* Modules name must start with the prefix "l10n_nl_".
+* Please avoid to put references to companies if is not necessary for copyright or licence reasons. 
+* For all the other technical conventions please refer to the officials "OCA contribution guidelines":http://odoo-community.org/page/website.how-to .
