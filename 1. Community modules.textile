@@ -11,6 +11,16 @@ Available for:
 _Related discussions:_
 * "Module proposal for Odoo V7":https://github.com/OCA/l10n-netherlands/issues/2
 
+h4. l10n_nl_partner_name
+
+A module containing Dutch conventions for partner names (infixes, initials, different title for address and salutation etc.)
+
+Available for:
+* Odoo V7
+
+_Related discussions:_
+* "Merge proposal":https://github.com/OCA/l10n-netherlands/pull/3
+
 h4. l10n_nl_xaf_auditfile_export
 
 Module to export the financial (accounting) information from Odoo to an .XAF file according to the "model provided by the Dutch tax authorities":http://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/aangifte_betalen_en_toezicht/toezicht/handhaving_en_controle/belastingcontrole_met_de_auditfile.
@@ -21,7 +31,3 @@ Available for:
 
 _Related discussions:_
 * "Module proposal for Odoo V7":https://github.com/OCA/l10n-netherlands/issues/1
-
-
-
-
