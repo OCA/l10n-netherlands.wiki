@@ -6,7 +6,7 @@ _Meanwhile for the OCA members there is a document attached to the project 'Loca
 |"l10n_nl_configurations":https://github.com/OCA/l10n-netherlands/wiki/1.-Community-modules#l10n_nl|8.0|||Draft|
 |"l10n_nl_xaf_auditfile_export":https://github.com/OCA/l10n-netherlands/wiki/1.-Community-modules#l10n_nl_xaf_auditfile_export|7.0|onesteinbv|12/14|Review|
 |"l10n_nl_xaf_auditfile_export":https://github.com/OCA/l10n-netherlands/wiki/1.-Community-modules#l10n_nl_xaf_auditfile_export|8.0|onesteinbv|12/14|Review|
-|"l10n_nl_partner_name":https://github.com/OCA/l10n-netherlands/wiki/1.-Community-modules#l10n_nl_partner_name|7.0|hbrunn|11/14|"Review":https://github.com/OCA/l10n-netherlands/pull/3|
+|"l10n_nl_partner_name":https://github.com/OCA/l10n-netherlands/wiki/1.-Community-modules#l10n_nl_partner_name|7.0|hbrunn|11/14|Done|
 |l10n_nl_tax_declaration_reporting|7.0|onesteinbv|01/15|In Progress|
 |l10n_nl_tax_declaration_reporting|8.0|onesteinbv|01/15|In Progress|
 |...|...|...|...|...|
