@@ -1,5 +1,4 @@
 _This page is in progress..._
-_Meanwhile for the OCA members there is a document attached to the project 'Local Netherlands Maintainers' containing a draft of the roadmap._
 
 |*Module*|*Odoo VXX*|*Assignee*|*Est. End*|*Status*|
 |"l10n_nl_configurations":https://github.com/OCA/l10n-netherlands/wiki/1.-Community-modules#l10n_nl|7.0|||Draft|
