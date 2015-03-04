@@ -31,3 +31,4 @@ Available for:
 
 _Related discussions:_
 * "Module proposal for Odoo V7":https://github.com/OCA/l10n-netherlands/issues/1
+* "Alternative proposal for Odoo V8 (NO xml_template required)":https://github.com/OCA/l10n-netherlands/pull/14
